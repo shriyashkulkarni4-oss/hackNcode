@@ -1,0 +1,57 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "AdminDashboard",
+            "request": "launch",
+            "mainClass": "demo.View.AdminDashboard",
+            "projectName": "demo"
+        },
+        {
+            "type": "java",
+            "name": "GameUI",
+            "request": "launch",
+            "mainClass": "demo.View.GameUI",
+            "projectName": "demo"
+        },
+        {
+            "type": "java",
+            "name": "player2",
+            "request": "launch",
+            "mainClass": "demo.View.player2",
+            "projectName": "demo"
+        },
+        {
+            "type": "java",
+            "name": "Admin_auth",
+            "request": "launch",
+            "mainClass": "demo.Model.Admin_auth",
+            "projectName": "demo"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "demo.Main",
+            "projectName": "demo"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "com.demo.Main",
+            "projectName": "demo",
+            "vmArgs": "--module-path \"C:/javafx-sdk-21.0.7/lib\" --add-modules javafx.controls,javafx.fxml"
+        }
+    ]
+}
