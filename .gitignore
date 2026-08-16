@@ -1,3 +1,8 @@
+# Redundant copies
+hackncode/
+demo.zip
+demo.txt
+
 # Firebase / GCP service account keys
 firebase-key*.json
 **/firebase-key*.json
