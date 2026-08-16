@@ -1,0 +1,21 @@
+# Firebase / GCP service account keys
+firebase-key*.json
+**/firebase-key*.json
+*.json.bak
+
+# Build artifacts (Maven)
+target/
+*.class
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets / environment
+.env
+*.env

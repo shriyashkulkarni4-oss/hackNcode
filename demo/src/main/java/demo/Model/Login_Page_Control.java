@@ -18,12 +18,12 @@ import org.json.JSONObject;
 
 public class Login_Page_Control {
 
-    String API_Key = "AIzaSyD3o36s4QXdfnSI1GF1RfEgTzPaoJk-tjw"; // Keep this secure!
+    String API_Key = System.getenv("FIREBASE_AUTH_API_KEY");
     public static Firestore db ;
     // Initialize Firebase Admin SDK once
     public Login_Page_Control() {
         try {
-            FileInputStream serviceAccount = new FileInputStream("D:\\Super-X\\all_proj\\demo\\src\\main\\resources\\firebase-key2.json");
+            FileInputStream serviceAccount = new FileInputStream(System.getenv("FIREBASE_KEY_PATH"));
             FirebaseOptions options = FirebaseOptions.builder()
                     .setCredentials(GoogleCredentials.fromStream(serviceAccount))
                     .build();
